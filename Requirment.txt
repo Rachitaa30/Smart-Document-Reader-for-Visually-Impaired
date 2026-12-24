@@ -1,0 +1,7 @@
+PyQt5
+PyMuPDF
+pywin32
+fastapi
+uvicorn
+numpy
+matplotlib
