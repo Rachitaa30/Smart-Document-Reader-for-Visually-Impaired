@@ -33,7 +33,16 @@ The application provides a simple graphical interface with audio controls and cu
 
 ## 📸 Screenshots
 
-Screenshots of the application will be added here.
+## 📸 Application Screenshots
+
+### Main Application Window
+![Main Window](main%20window.png)
+
+### Document Reading Interface
+![Document Reading](read%20loud%202.png)
+
+### Speech Controls
+![Speech Controls](Control.png)
 
 ## ⚙️ Installation
 
@@ -50,6 +59,7 @@ cd Smart-Document-Reader-for-Visually-Impaired
 
 
 Step 3: Install dependencies
+
 
 
 pip install -r requirements.txt
